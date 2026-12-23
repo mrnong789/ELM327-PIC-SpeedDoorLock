@@ -1,0 +1,6 @@
+/_build/
+/out/*
+!/out/doorlock/
+/out/doorlock/*
+!/out/doorlock/default.hex
+/.vscode/doorlock.mplab.json.1.9.backup

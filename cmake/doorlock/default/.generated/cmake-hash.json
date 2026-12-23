@@ -1,0 +1,9 @@
+{
+    "hashFileVersion": "1.1.0",
+    "projectFileHash": "0f4f13c24fb0c5bf8dbc309abd0a23663715dd8622bab1f2e1e87981fc85b21c",
+    "cmakeFilesHash": "1778fd991de646a9b0b7bed7aad7f0204a227c5988c5f96082ac9fe5619bbd8f",
+    "cmakerVersion": "7.1.0",
+    "workspacePath": "d:/lap/mplabprojects/door-lock-toyota",
+    "toolchainPath": "c:/program files/microchip/xc8/v4.00",
+    "compilerPath": "c:/program files/microchip/xc8/v4.00/bin/xc8-cc"
+}
